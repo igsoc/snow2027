@@ -44,7 +44,7 @@ footer:
       icon: "fab fa-linkedin"
       url: "https://www.linkedin.com/company/international-glaciological-society/"
     - label: "BlueSky"
-      icon: "fab fa-bluesky"
+      icon: "fa-brands fa-bluesky"
       url: "https://bsky.app/profile/igsoc.bsky.social"
     - label: "Facebook"
       icon: "fab fa-facebook"
