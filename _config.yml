@@ -10,9 +10,9 @@ oneflow-skin    : "air" # "default", "air", "aqua", "contrast", "dark", "dirt", 
 
 # Site Settings
 locale                   : "en-US"
-title                    : "IGS Symposium on Snow in a Warming Climate"
+title                    : "IGS Symposium on Snow in a Warming Climate: Processes, Extremes, and Disaster Risk"
 title_separator          : "-"
-subtitle                 : "Aomori 2027: Processes, Extremes, and Disaster Risk" # Displayed in the masthead below the title, use " " for no subtitle
+subtitle                 : "Aomori 2027" # Displayed in the masthead below the title, use " " for no subtitle
 url                      : "http://igsoc.org/" # the base hostname & protocol for your site
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : "igsoc/snow2027" # GitHub username/repo-name
