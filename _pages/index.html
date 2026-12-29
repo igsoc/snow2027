@@ -24,74 +24,70 @@ excerpt: "**Processes, Extremes, and Disaster Risk**"
 
 
 gallery:
-    - url: /assets/images/header.webp
-      image_path: /assets/images/header.webp
-      alt: "placeholder image 1"
-      title: "Image 1 title caption"
-    - url: /assets/images/sydney-2.webp
-      image_path: /assets/images/sydney-2.webp
-      alt: "placeholder image 2"
-      title: "Image 2 title caption"
-    - url: /assets/images/sydney-3.webp
-      image_path: /assets/images/sydney-3.webp
-      alt: "placeholder image 3"
-      title: "Image 3 title caption"
-
-
-round-images:
-    - image-path: /assets/images/header.webp
-      size: "full"
-      header: "Header 1"
-      caption: "Caption 1"
-    - image-path: "/snow2027/assets/images/sydney-2.webp"
-      size: "third"
-      header: "Header 2"
-      caption: "Caption 2"
-    - image-path: "/assets/images/sydney-3.webp"
-      size: "third"
-      header: "Header 3"
-      caption: "Caption 3"
-    - image-path: "/assets/images/sydney-4.webp"
-      size: "third"
-      header: "Header 4"
-      caption: "Caption 4"
-    - image-path: "/assets/images/sydney-5.webp"
-      size: "half"
-      header: "Header 5"
-      caption: "Caption 5"
-    - image-path: "/assets/images/sydney-6.webp"
-      size: "half"
-      header: "Header 6"
-      caption: "Caption 6"
+    - url: /assets/images/7956.webp
+      image_path: /assets/images/7956.webp
+      alt: "trail going up stairs under red japanese maple"
+      title: ""
+    - url: /assets/images/8908.webp
+      image_path: /assets/images/8908.webp
+      alt: "two snowshoers in snowy mountains with trees covered by snow"
+      title: ""
+    - url: /assets/images/8060.webp
+      image_path: /assets/images/8060.webp
+      alt: "suspension bridge in Aormori City at night"
+      title: ""
 
 image-text-row:
-    - header: "Image-Text-Row"
-      excerpt: "This is an image-text-row"
-      image-url: "/assets/images/header.webp"
-      alt-text: "Alternative text for the image"
-      image-width: "400px"
+    - header: "Theme"
+      excerpt: "This symposium will provide a forum for the international research community to present and discuss recent advances in the observation, experiments, modelling, and theoretical understanding of snow processes and their interactions with the climate system. Contributions are expected to address a broad range of topics, from fundamental physical processes to applied aspects related to hazard assessment and societal impacts. Particular attention will be given to snow-related hazards and disaster risk, including their implications for infrastructure, transportation, and society. The symposium will also offer opportunities to identify key research gaps and to promote interdisciplinary approaches for advancing knowledge of snow in a changing climate."
+      image-url: "/snow2027/assets/images/IGS_Aomori_logo.webp"
+      alt-text: "conference logo for IGS 2027 Snow Symposium"
+      image-width: "300px"
       image-right: false
 
-image-text-row-two:
-    - header: "Image-Text-Row"
-      excerpt: "This is an image-text-row with the image on the right (on large enough screens) and a little bit longer text plus a button"
-      btn-url: "#"
-      btn-class: "info"
-      btn-label: "A button"
-      blank: false
-      image-url: "/assets/images/sydney-2.webp"
-      alt-text: "Alternative text for the image"
-      image-width: "400px"
-      image-right: true
 ---
 
 <section class="site-section alternative-color first-section" id="section-1">
 
-    <h1>This is OneFlow Jekyll Theme. Section 1, in alternative color</h1>
+    {% include image-text-row %}
+    
+    <p>Seasonal snow is a key component of the Earth system, exerting strong
+controls on climate, hydrology, ecosystems, and human activities across
+a wide range of spatial and temporal scales. In a warming climate, snow
+regimes are undergoing significant changes, including shifts in snowfall
+characteristics, an increasing occurrence of rain-on-snow events, and
+alterations in snowpack structure, duration, and spatial distribution. These
+changes have important implications for water resources, natural hazards,
+and socio-economic systems, particularly in regions where seasonal snow
+plays a dominant role.</p>
 
-    <h2>Practical Design</h2>
+    <p>Snow processes are also closely linked to the climate system through a
+range of feedback mechanisms, including snow–albedo interactions and
+their influence on atmospheric circulation. Variations in snow cover and
+snow properties can affect climate variability and extremes, while also
+contributing to changes in the frequency and magnitude of snow-related
+hazards such as avalanches, flooding, and infrastructure impacts. A
+comprehensive understanding of these processes, and their interactions
+across scales, remains an important challenge for the scientific community.</p>
 
-    <p>With its practical design and intuitive layout, OneFlow offers a seamless user experience for showcasing your content.</p>
+    <h2>Suggested Topics</h2>
+    
+    <p>We seek papers and presentations on timely topics related to snow processes,
+extremes, and associated impacts in a warming climate. Contributions
+may include observational, numerical, theoretical, laboratory, or applied
+approaches. Key topics include (but are not limited to):</p>
+
+    <ul>
+        <li>Physical Processes of Seasonal Snow</li>
+        <li>Snow–Climate Interactions and Feedbacks</li>
+        <li>Snow-Related Extreme Events and Hazards</li>
+        <li>Snow Impacts on Infrastructure, Transportation, and Society</li>
+        <li>Hydrological Processes and Water Resources</li>
+        <li>Observational Advances in Snow Science</li>
+        <li>Advances in Modelling and Prediction</li>
+        <li>Risk Assessment, Adaptation, and Early Warning</li>
+        <li>Emerging Challenges and Future Perspectives</li>
+    </ul>
 
     <a href="https://oneflow-jekyll-theme-example-one.github.io/" rel="noopener noreferrer nofollow" target="_blank" class="btn btn--primary">
         Theme Example Website One
@@ -108,27 +104,7 @@ image-text-row-two:
     OneFlow is licensed under the <a href="https://opensource.org/license/mit/" rel="noopener noreferrer nofollow" target="_blank">MIT License</a>.
     That means, you can freely copy, use and customize it - whatever you like!
 
-    <h2>Drop in galleries, round images or image-text-rows</h2>
-
-    <h3>Gallery</h3>
-
-    {% include gallery caption="Gallery captions, just like the rest of the theme, **support Markdown**"%}
-
-    <h3> Round Images</h3>
-
-    {% include round-images %}
-
-    <h3> Image-Text-Rows</h3>
-
-    {% include image-text-row %}
-
-    <hr>
-
-    {% include image-text-row id="image-text-row-two" %}
-
-    <h2> Responsive Video Embed</h2>
-
-    {% include video id="xTo8Q9asVfc" provider="youtube" %}
+    {% include gallery %}
 
 </section>
 
