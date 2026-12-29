@@ -39,7 +39,7 @@ footer:
       url: "http://igsoc.org/"
     - label: "Email"
       icon: "fa fa-envelope"
-      url: "mailto: igsoc@igsoc.org"
+      url: "mailto:igsoc@igsoc.org"
     - label: "LinkedIn"
       icon: "fab fa-linkedin"
       url: "https://www.linkedin.com/company/international-glaciological-society/"
@@ -54,7 +54,7 @@ footer:
       url: "https://www.instagram.com/igsoc/"
     - label: "YouTube"
       icon: "fab fa-youtube"
-      url: "https://www.youtube.com/channel/@igsoc"
+      url: "https://www.youtube.com/@igsoc"
   copyright: "International Glaciological Society" # Replace with your own
 
 
