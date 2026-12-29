@@ -1,18 +1,14 @@
 # main links
 main:
-  - title: "Theme Documentation"
-    url: https://perstarke-webdev.de/oneflow-jekyll-theme
-    blank: true
-    description: "The documentation for this theme, on https://perstarke-webdev.de"
-  - title: "Section 1"
+  - title: "Theme"
     url: /#section-1
     blank: false
-  - title: "Section 2"
+  - title: "Program"
     url: /#section-2
     blank: false
-  - title: "Section 3"
+  - title: "Venue & Travel"
     url: /#section-3
     blank: false
-  - title: "Section 4"
+  - title: "More Info"
     url: /#section-4
     blank: false
