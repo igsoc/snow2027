@@ -1,5 +1,8 @@
 # main links
 main:
+  - title: "Home"
+    url: /#
+    blank: false  
   - title: "Theme"
     url: /#section-1
     blank: false
